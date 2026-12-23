@@ -687,5 +687,351 @@
       }
     ],
     "n": "Xmas candle string (sparse)"
+  },
+  "41": {
+    "on": true,
+    "bri": 128,
+    "transition": 7,
+    "mainseg": 0,
+    "seg": [
+      {
+        "id": 0,
+        "start": 0,
+        "stop": 177,
+        "grp": 1,
+        "spc": 0,
+        "of": 0,
+        "on": true,
+        "frz": false,
+        "bri": 255,
+        "fx": 38,
+        "sx": 24,
+        "ix": 128,
+        "pal": 50,
+        "col": [
+          [255, 0, 0],
+          [0, 0, 0],
+          [0, 0, 0]
+        ],
+        "sel": true,
+        "rev": false,
+        "mi": false,
+        "o1": false,
+        "o2": false,
+        "o3": false,
+        "m12": 0
+      }
+    ],
+    "n": "Aurora"
+  },
+  "42": {
+    "on": true,
+    "bri": 128,
+    "transition": 7,
+    "mainseg": 0,
+    "seg": [
+      {
+        "id": 0,
+        "start": 0,
+        "stop": 177,
+        "grp": 1,
+        "spc": 0,
+        "of": 0,
+        "on": true,
+        "frz": false,
+        "bri": 255,
+        "fx": 111,
+        "sx": 128,
+        "ix": 128,
+        "pal": 0,
+        "col": [
+          [13, 10, 221],
+          [0, 0, 0],
+          [0, 0, 0]
+        ],
+        "sel": true,
+        "rev": false,
+        "mi": false,
+        "o1": false,
+        "o2": false,
+        "o3": false,
+        "m12": 0
+      }
+    ],
+    "n": "Hanukkah blue Chunchun"
+  },
+  "43": {
+    "on": true,
+    "bri": 128,
+    "transition": 7,
+    "mainseg": 0,
+    "seg": [
+      {
+        "id": 0,
+        "start": 0,
+        "stop": 177,
+        "grp": 1,
+        "spc": 0,
+        "of": 0,
+        "on": true,
+        "frz": false,
+        "bri": 255,
+        "fx": 111,
+        "sx": 128,
+        "ix": 128,
+        "pal": 0,
+        "col": [
+          [255, 0, 0],
+          [0, 0, 0],
+          [0, 0, 0]
+        ],
+        "sel": true,
+        "rev": false,
+        "mi": false,
+        "o1": false,
+        "o2": false,
+        "o3": false,
+        "m12": 0
+      }
+    ],
+    "n": "Red Chunchun"
+  },
+  "44": {
+    "on": true,
+    "bri": 128,
+    "transition": 7,
+    "mainseg": 0,
+    "seg": [
+      {
+        "id": 0,
+        "start": 0,
+        "stop": 177,
+        "grp": 1,
+        "spc": 0,
+        "of": 60,
+        "on": true,
+        "frz": false,
+        "bri": 255,
+        "fx": 66,
+        "sx": 64,
+        "ix": 160,
+        "pal": 35,
+        "col": [
+          [255, 0, 0],
+          [0, 0, 0],
+          [0, 0, 0]
+        ],
+        "sel": true,
+        "rev": false,
+        "mi": true,
+        "o1": false,
+        "o2": false,
+        "o3": false,
+        "m12": 0,
+        "c2": 0
+      }
+    ],
+    "n": "Fire from bottom"
+  },
+  "45": {
+    "on": true,
+    "bri": 128,
+    "transition": 7,
+    "mainseg": 0,
+    "seg": [
+      {
+        "id": 0,
+        "start": 0,
+        "stop": 177,
+        "grp": 1,
+        "spc": 0,
+        "of": 0,
+        "on": true,
+        "frz": false,
+        "bri": 255,
+        "fx": 42,
+        "sx": 128,
+        "ix": 192,
+        "pal": 11,
+        "col": [
+          [255, 0, 0],
+          [0, 0, 0],
+          [0, 0, 0]
+        ],
+        "sel": true,
+        "rev": false,
+        "mi": false,
+        "o1": false,
+        "o2": false,
+        "o3": false,
+        "m12": 0
+      }
+    ],
+    "n": "Fireworks"
+  },
+  "46": {
+    "on": true,
+    "bri": 128,
+    "transition": 7,
+    "mainseg": 0,
+    "seg": [
+      {
+        "id": 0,
+        "start": 0,
+        "stop": 177,
+        "grp": 1,
+        "spc": 0,
+        "of": 60,
+        "on": true,
+        "frz": false,
+        "bri": 255,
+        "fx": 90,
+        "sx": 128,
+        "ix": 0,
+        "pal": 11,
+        "col": [
+          [255, 0, 0],
+          [0, 0, 0],
+          [0, 0, 0]
+        ],
+        "sel": true,
+        "rev": false,
+        "mi": true,
+        "o1": false,
+        "o2": false,
+        "o3": false,
+        "m12": 0
+      }
+    ],
+    "n": "Fireworks 1D from bottom"
+  },
+  "47": {
+    "on": true,
+    "bri": 128,
+    "transition": 7,
+    "mainseg": 0,
+    "seg": [
+      {
+        "id": 0,
+        "start": 0,
+        "stop": 177,
+        "grp": 1,
+        "spc": 0,
+        "of": 0,
+        "on": true,
+        "frz": false,
+        "bri": 255,
+        "fx": 64,
+        "sx": 64,
+        "ix": 128,
+        "pal": 0,
+        "col": [
+          [255, 0, 0],
+          [0, 0, 0],
+          [0, 0, 0]
+        ],
+        "sel": true,
+        "rev": false,
+        "mi": false,
+        "o1": false,
+        "o2": false,
+        "o3": false,
+        "m12": 0
+      }
+    ],
+    "n": "Juggle"
+  },
+  "48": {
+    "on": true,
+    "bri": 128,
+    "transition": 7,
+    "mainseg": 0,
+    "seg": [
+      {
+        "id": 0,
+        "start": 0,
+        "stop": 177,
+        "grp": 1,
+        "spc": 0,
+        "of": 148,
+        "on": true,
+        "frz": false,
+        "bri": 255,
+        "fx": 129,
+        "sx": 128,
+        "ix": 64,
+        "pal": 48,
+        "col": [
+          [255, 0, 0],
+          [0, 0, 0],
+          [0, 0, 0]
+        ],
+        "sel": true,
+        "rev": false,
+        "mi": false,
+        "o1": false,
+        "o2": false,
+        "o3": false,
+        "m12": 0,
+        "si": 0
+      }
+    ],
+    "n": "Xmas Pixelwave"
+  },
+  "49": {
+    "on": true,
+    "bri": 128,
+    "transition": 7,
+    "mainseg": 0,
+    "seg": [
+      {
+        "id": 0,
+        "start": 0,
+        "stop": 177,
+        "grp": 1,
+        "spc": 0,
+        "of": 0,
+        "on": true,
+        "frz": false,
+        "bri": 255,
+        "fx": 50,
+        "sx": 128,
+        "ix": 24,
+        "pal": 0,
+        "col": [
+          [255, 0, 0],
+          [255, 255, 255],
+          [0, 0, 0]
+        ],
+        "sel": true,
+        "rev": false,
+        "mi": false,
+        "o1": false,
+        "o2": false,
+        "o3": false,
+        "m12": 0
+      }
+    ],
+    "n": "Two dots red white"
+  },
+  "50": {
+    "on": true,
+    "n": "Holiday mix 45s",
+    "playlist": {
+      "ps": [
+        21, 22, 23, 24, 25, 26, 27, 28, 29, 32, 41, 42, 43, 7, 44, 45, 46, 47,
+        48, 49
+      ],
+      "dur": [
+        450, 450, 450, 450, 450, 450, 450, 450, 450, 450, 450, 450, 450, 450,
+        450, 450, 450, 450, 450, 450
+      ],
+      "transition": [
+        7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7
+      ],
+      "repeat": 0,
+      "end": 0,
+      "r": true
+    }
   }
 }
