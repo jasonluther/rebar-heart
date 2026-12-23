@@ -4,7 +4,7 @@ Inspired by [Jiří Praus](http://www.jiripraus.cz/)'s [beating LED heart](https
 
 ![Heartbeat](img/heartbeat.gif)
 
-The heart is made of 1/2" rebar, with an Adafruit NeoPixel strip driven by a Raspberry Pi.
+The heart is made of 1/2" rebar, with an Adafruit NeoPixel strip originally driven by a Raspberry Pi. It now runs from an ESP32 controller with [WLED](src/wled/README.md).
 
 Is it a little cheesy? Sure, it's a giant heart that lights up with silly animations! But it's a fun beginner-level project in welding, electronics, and programming. I had a great time making it, and I hope this write-up helps you with your own project.
 
