@@ -2,7 +2,7 @@
 
 Presets and settings for running the heart from a Gledopto ESP32 controller with [WLED](https://kno.wled.ge/) 16.0.1, instead of the Raspberry Pi.
 
-- `presets.json`: presets 1-8 approximate the Python animations, 21-28 are Christmas patterns, and 10 and 30 are playlists that shuffle each set every 10 minutes. Playlist 31 shuffles the Christmas set every 45 seconds.
+- `presets.json`: presets 1-8 approximate the Python animations, 21-29 and 32 are Christmas patterns (29 and 32 light 20 spaced bulbs, like a string of lights), and 10 and 30 are playlists that shuffle each set every 10 minutes. Playlist 31 shuffles the Christmas set every 45 seconds.
 - `settings.json`: the LED hardware, light, startup, and timer sections of the WLED configuration. The strip has 177 GRB pixels on GPIO 16, with a 6000 mA limit. The heart starts with preset 1 at power-on. Timers start preset 31 at 7:40 AM and preset 40 (off) at 10:30 PM every day, which needs time sync (NTP) and the time zone set on the controller.
 
 The network and security settings are left out on purpose, because this repository is public. `settings.json` is therefore not a full backup: do not load it with WLED's "Restore configuration".

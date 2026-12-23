@@ -592,9 +592,9 @@
     "on": true,
     "n": "Xmas mix",
     "playlist": {
-      "ps": [21, 22, 23, 24, 25, 26, 27, 28],
-      "dur": [6000, 6000, 6000, 6000, 6000, 6000, 6000, 6000],
-      "transition": [7, 7, 7, 7, 7, 7, 7, 7],
+      "ps": [21, 22, 23, 24, 25, 26, 27, 28, 29, 32],
+      "dur": [6000, 6000, 6000, 6000, 6000, 6000, 6000, 6000, 6000, 6000],
+      "transition": [7, 7, 7, 7, 7, 7, 7, 7, 7, 7],
       "repeat": 0,
       "end": 0,
       "r": true
@@ -604,9 +604,9 @@
     "on": true,
     "n": "Xmas mix 45s",
     "playlist": {
-      "ps": [21, 22, 23, 24, 25, 26, 27, 28],
-      "dur": [450, 450, 450, 450, 450, 450, 450, 450],
-      "transition": [7, 7, 7, 7, 7, 7, 7, 7],
+      "ps": [21, 22, 23, 24, 25, 26, 27, 28, 29, 32],
+      "dur": [450, 450, 450, 450, 450, 450, 450, 450, 450, 450],
+      "transition": [7, 7, 7, 7, 7, 7, 7, 7, 7, 7],
       "repeat": 0,
       "end": 0,
       "r": true
@@ -615,5 +615,77 @@
   "40": {
     "on": false,
     "n": "Off"
+  },
+  "29": {
+    "on": true,
+    "bri": 128,
+    "transition": 7,
+    "mainseg": 0,
+    "seg": [
+      {
+        "id": 0,
+        "start": 0,
+        "stop": 177,
+        "grp": 2,
+        "spc": 7,
+        "of": 0,
+        "on": true,
+        "frz": false,
+        "bri": 255,
+        "fx": 49,
+        "sx": 100,
+        "ix": 0,
+        "pal": 52,
+        "col": [
+          [255, 0, 0],
+          [0, 0, 0],
+          [0, 0, 0]
+        ],
+        "sel": true,
+        "rev": false,
+        "mi": false,
+        "o1": false,
+        "o2": false,
+        "o3": false,
+        "m12": 0
+      }
+    ],
+    "n": "Xmas C9 string (sparse)"
+  },
+  "32": {
+    "on": true,
+    "bri": 128,
+    "transition": 7,
+    "mainseg": 0,
+    "seg": [
+      {
+        "id": 0,
+        "start": 0,
+        "stop": 177,
+        "grp": 2,
+        "spc": 7,
+        "of": 0,
+        "on": true,
+        "frz": false,
+        "bri": 255,
+        "fx": 102,
+        "sx": 96,
+        "ix": 224,
+        "pal": 0,
+        "col": [
+          [255, 130, 30],
+          [0, 0, 0],
+          [0, 0, 0]
+        ],
+        "sel": true,
+        "rev": false,
+        "mi": false,
+        "o1": false,
+        "o2": false,
+        "o3": false,
+        "m12": 0
+      }
+    ],
+    "n": "Xmas candle string (sparse)"
   }
 }
