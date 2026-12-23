@@ -1,0 +1,603 @@
+{
+  "0": {},
+  "1": {
+    "on": true,
+    "bri": 128,
+    "transition": 7,
+    "mainseg": 0,
+    "seg": [
+      {
+        "id": 0,
+        "start": 0,
+        "stop": 177,
+        "grp": 1,
+        "spc": 0,
+        "of": 0,
+        "on": true,
+        "frz": false,
+        "bri": 255,
+        "fx": 100,
+        "sx": 0,
+        "ix": 128,
+        "pal": 0,
+        "col": [
+          [255, 0, 0],
+          [0, 0, 0],
+          [0, 0, 0]
+        ],
+        "sel": true,
+        "rev": false,
+        "mi": false,
+        "o1": false,
+        "o2": false,
+        "o3": false,
+        "m12": 0
+      }
+    ],
+    "n": "Heartbeat red"
+  },
+  "2": {
+    "on": true,
+    "bri": 128,
+    "transition": 7,
+    "mainseg": 0,
+    "seg": [
+      {
+        "id": 0,
+        "start": 0,
+        "stop": 177,
+        "grp": 1,
+        "spc": 0,
+        "of": 0,
+        "on": true,
+        "frz": false,
+        "bri": 255,
+        "fx": 100,
+        "sx": 0,
+        "ix": 128,
+        "pal": 0,
+        "col": [
+          [255, 85, 0],
+          [0, 0, 0],
+          [0, 0, 0]
+        ],
+        "sel": true,
+        "rev": false,
+        "mi": false,
+        "o1": false,
+        "o2": false,
+        "o3": false,
+        "m12": 0
+      }
+    ],
+    "n": "Heartbeat orange"
+  },
+  "3": {
+    "on": true,
+    "bri": 128,
+    "transition": 7,
+    "mainseg": 0,
+    "seg": [
+      {
+        "id": 0,
+        "start": 0,
+        "stop": 177,
+        "grp": 1,
+        "spc": 0,
+        "of": 0,
+        "on": true,
+        "frz": false,
+        "bri": 255,
+        "fx": 100,
+        "sx": 0,
+        "ix": 128,
+        "pal": 0,
+        "col": [
+          [13, 9, 230],
+          [0, 0, 0],
+          [0, 0, 0]
+        ],
+        "sel": true,
+        "rev": false,
+        "mi": false,
+        "o1": false,
+        "o2": false,
+        "o3": false,
+        "m12": 0
+      }
+    ],
+    "n": "Heartbeat blue"
+  },
+  "4": {
+    "on": true,
+    "bri": 128,
+    "transition": 7,
+    "mainseg": 0,
+    "seg": [
+      {
+        "id": 0,
+        "start": 0,
+        "stop": 177,
+        "grp": 1,
+        "spc": 0,
+        "of": 148,
+        "on": true,
+        "frz": false,
+        "bri": 255,
+        "fx": 94,
+        "sx": 60,
+        "ix": 128,
+        "pal": 0,
+        "col": [
+          [255, 0, 0],
+          [0, 0, 0],
+          [0, 0, 0]
+        ],
+        "sel": true,
+        "rev": false,
+        "mi": false,
+        "o1": false,
+        "o2": false,
+        "o3": false,
+        "m12": 0
+      }
+    ],
+    "n": "Pendulum rainbow"
+  },
+  "5": {
+    "on": true,
+    "bri": 128,
+    "transition": 7,
+    "mainseg": 0,
+    "seg": [
+      {
+        "id": 0,
+        "start": 0,
+        "stop": 177,
+        "grp": 1,
+        "spc": 0,
+        "of": 148,
+        "on": true,
+        "frz": false,
+        "bri": 255,
+        "fx": 92,
+        "sx": 60,
+        "ix": 128,
+        "pal": 0,
+        "col": [
+          [255, 140, 0],
+          [0, 0, 0],
+          [0, 0, 0]
+        ],
+        "sel": true,
+        "rev": false,
+        "mi": false,
+        "o1": false,
+        "o2": false,
+        "o3": false,
+        "m12": 0
+      }
+    ],
+    "n": "Pendulum orange"
+  },
+  "6": {
+    "on": true,
+    "bri": 128,
+    "transition": 7,
+    "mainseg": 0,
+    "seg": [
+      {
+        "id": 0,
+        "start": 0,
+        "stop": 177,
+        "grp": 1,
+        "spc": 0,
+        "of": 148,
+        "on": true,
+        "frz": false,
+        "bri": 255,
+        "fx": 92,
+        "sx": 60,
+        "ix": 128,
+        "pal": 0,
+        "col": [
+          [13, 9, 230],
+          [0, 0, 0],
+          [0, 0, 0]
+        ],
+        "sel": true,
+        "rev": false,
+        "mi": false,
+        "o1": false,
+        "o2": false,
+        "o3": false,
+        "m12": 0
+      }
+    ],
+    "n": "Pendulum blue"
+  },
+  "7": {
+    "on": true,
+    "bri": 128,
+    "transition": 7,
+    "mainseg": 0,
+    "seg": [
+      {
+        "id": 0,
+        "start": 0,
+        "stop": 177,
+        "grp": 1,
+        "spc": 0,
+        "of": 0,
+        "on": true,
+        "frz": false,
+        "bri": 255,
+        "fx": 74,
+        "sx": 128,
+        "ix": 128,
+        "pal": 11,
+        "col": [
+          [255, 0, 0],
+          [0, 0, 0],
+          [0, 0, 0]
+        ],
+        "sel": true,
+        "rev": false,
+        "mi": false,
+        "o1": false,
+        "o2": false,
+        "o3": false,
+        "m12": 0
+      }
+    ],
+    "n": "Twinkle"
+  },
+  "8": {
+    "on": true,
+    "bri": 51,
+    "transition": 7,
+    "mainseg": 0,
+    "seg": [
+      {
+        "id": 0,
+        "start": 0,
+        "stop": 177,
+        "grp": 1,
+        "spc": 0,
+        "of": 0,
+        "on": true,
+        "frz": false,
+        "bri": 255,
+        "fx": 9,
+        "sx": 4,
+        "ix": 128,
+        "pal": 0,
+        "col": [
+          [255, 0, 0],
+          [0, 0, 0],
+          [0, 0, 0]
+        ],
+        "sel": true,
+        "rev": false,
+        "mi": false,
+        "o1": false,
+        "o2": false,
+        "o3": false,
+        "m12": 0
+      }
+    ],
+    "n": "Rainbow"
+  },
+  "10": {
+    "on": true,
+    "n": "Random mix",
+    "playlist": {
+      "ps": [1, 2, 3, 4, 5, 6, 7, 8],
+      "dur": [6000, 6000, 6000, 6000, 6000, 6000, 6000, 6000],
+      "transition": [7, 7, 7, 7, 7, 7, 7, 7],
+      "repeat": 0,
+      "end": 0,
+      "r": true
+    }
+  },
+  "21": {
+    "on": true,
+    "bri": 128,
+    "transition": 7,
+    "mainseg": 0,
+    "seg": [
+      {
+        "id": 0,
+        "start": 0,
+        "stop": 177,
+        "grp": 1,
+        "spc": 0,
+        "of": 0,
+        "on": true,
+        "frz": false,
+        "bri": 255,
+        "fx": 49,
+        "sx": 100,
+        "ix": 60,
+        "pal": 48,
+        "col": [
+          [255, 0, 0],
+          [0, 0, 0],
+          [0, 0, 0]
+        ],
+        "sel": true,
+        "rev": false,
+        "mi": false,
+        "o1": false,
+        "o2": false,
+        "o3": false,
+        "m12": 0
+      }
+    ],
+    "n": "Xmas C9 bulbs"
+  },
+  "22": {
+    "on": true,
+    "bri": 128,
+    "transition": 7,
+    "mainseg": 0,
+    "seg": [
+      {
+        "id": 0,
+        "start": 0,
+        "stop": 177,
+        "grp": 1,
+        "spc": 0,
+        "of": 0,
+        "on": true,
+        "frz": false,
+        "bri": 255,
+        "fx": 80,
+        "sx": 100,
+        "ix": 160,
+        "pal": 3,
+        "col": [
+          [255, 0, 0],
+          [0, 255, 0],
+          [0, 0, 0]
+        ],
+        "sel": true,
+        "rev": false,
+        "mi": false,
+        "o1": false,
+        "o2": false,
+        "o3": false,
+        "m12": 0
+      }
+    ],
+    "n": "Xmas red green twinkle"
+  },
+  "23": {
+    "on": true,
+    "bri": 128,
+    "transition": 7,
+    "mainseg": 0,
+    "seg": [
+      {
+        "id": 0,
+        "start": 0,
+        "stop": 177,
+        "grp": 1,
+        "spc": 0,
+        "of": 0,
+        "on": true,
+        "frz": false,
+        "bri": 255,
+        "fx": 37,
+        "sx": 100,
+        "ix": 64,
+        "pal": 0,
+        "col": [
+          [255, 0, 0],
+          [255, 255, 255],
+          [0, 0, 0]
+        ],
+        "sel": true,
+        "rev": false,
+        "mi": false,
+        "o1": false,
+        "o2": false,
+        "o3": false,
+        "m12": 0
+      }
+    ],
+    "n": "Xmas candy cane"
+  },
+  "24": {
+    "on": true,
+    "bri": 128,
+    "transition": 7,
+    "mainseg": 0,
+    "seg": [
+      {
+        "id": 0,
+        "start": 0,
+        "stop": 177,
+        "grp": 1,
+        "spc": 0,
+        "of": 0,
+        "on": true,
+        "frz": false,
+        "bri": 255,
+        "fx": 37,
+        "sx": 60,
+        "ix": 64,
+        "pal": 0,
+        "col": [
+          [255, 0, 0],
+          [0, 255, 0],
+          [0, 0, 0]
+        ],
+        "sel": true,
+        "rev": false,
+        "mi": false,
+        "o1": false,
+        "o2": false,
+        "o3": false,
+        "m12": 0
+      }
+    ],
+    "n": "Xmas red green chase"
+  },
+  "25": {
+    "on": true,
+    "bri": 128,
+    "transition": 7,
+    "mainseg": 0,
+    "seg": [
+      {
+        "id": 0,
+        "start": 0,
+        "stop": 177,
+        "grp": 1,
+        "spc": 0,
+        "of": 0,
+        "on": true,
+        "frz": false,
+        "bri": 255,
+        "fx": 84,
+        "sx": 128,
+        "ix": 64,
+        "pal": 0,
+        "col": [
+          [255, 0, 0],
+          [0, 255, 0],
+          [255, 150, 60]
+        ],
+        "sel": true,
+        "rev": false,
+        "mi": false,
+        "o1": false,
+        "o2": false,
+        "o3": false,
+        "m12": 0
+      }
+    ],
+    "n": "Xmas tri stripes"
+  },
+  "26": {
+    "on": true,
+    "bri": 128,
+    "transition": 7,
+    "mainseg": 0,
+    "seg": [
+      {
+        "id": 0,
+        "start": 0,
+        "stop": 177,
+        "grp": 1,
+        "spc": 0,
+        "of": 0,
+        "on": true,
+        "frz": false,
+        "bri": 255,
+        "fx": 49,
+        "sx": 100,
+        "ix": 100,
+        "pal": 0,
+        "col": [
+          [255, 150, 60],
+          [0, 0, 0],
+          [0, 0, 0]
+        ],
+        "sel": true,
+        "rev": false,
+        "mi": false,
+        "o1": false,
+        "o2": false,
+        "o3": false,
+        "m12": 0
+      }
+    ],
+    "n": "Xmas warm white fairy"
+  },
+  "27": {
+    "on": true,
+    "bri": 128,
+    "transition": 7,
+    "mainseg": 0,
+    "seg": [
+      {
+        "id": 0,
+        "start": 0,
+        "stop": 177,
+        "grp": 1,
+        "spc": 0,
+        "of": 0,
+        "on": true,
+        "frz": false,
+        "bri": 255,
+        "fx": 103,
+        "sx": 128,
+        "ix": 160,
+        "pal": 0,
+        "col": [
+          [0, 20, 90],
+          [0, 0, 0],
+          [255, 255, 255]
+        ],
+        "sel": true,
+        "rev": false,
+        "mi": false,
+        "o1": false,
+        "o2": false,
+        "o3": false,
+        "m12": 0
+      }
+    ],
+    "n": "Xmas snow sparkle"
+  },
+  "28": {
+    "on": true,
+    "bri": 128,
+    "transition": 7,
+    "mainseg": 0,
+    "seg": [
+      {
+        "id": 0,
+        "start": 0,
+        "stop": 177,
+        "grp": 1,
+        "spc": 0,
+        "of": 0,
+        "on": true,
+        "frz": false,
+        "bri": 255,
+        "fx": 102,
+        "sx": 96,
+        "ix": 224,
+        "pal": 0,
+        "col": [
+          [255, 130, 30],
+          [0, 0, 0],
+          [0, 0, 0]
+        ],
+        "sel": true,
+        "rev": false,
+        "mi": false,
+        "o1": false,
+        "o2": false,
+        "o3": false,
+        "m12": 0
+      }
+    ],
+    "n": "Xmas candlelight"
+  },
+  "30": {
+    "on": true,
+    "n": "Xmas mix",
+    "playlist": {
+      "ps": [21, 22, 23, 24, 25, 26, 27, 28],
+      "dur": [6000, 6000, 6000, 6000, 6000, 6000, 6000, 6000],
+      "transition": [7, 7, 7, 7, 7, 7, 7, 7],
+      "repeat": 0,
+      "end": 0,
+      "r": true
+    }
+  }
+}

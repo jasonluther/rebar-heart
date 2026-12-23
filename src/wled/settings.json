@@ -1,0 +1,87 @@
+{
+  "hw": {
+    "led": {
+      "total": 177,
+      "maxpwr": 6000,
+      "cct": false,
+      "cr": false,
+      "ic": false,
+      "cb": 0,
+      "fps": 42,
+      "rgbwm": 255,
+      "ins": [
+        {
+          "start": 0,
+          "len": 177,
+          "pin": [16],
+          "order": 0,
+          "rev": false,
+          "skip": 0,
+          "type": 22,
+          "ref": false,
+          "rgbwm": 0,
+          "freq": 0,
+          "maxpwr": 6000,
+          "ledma": 55,
+          "drv": 0,
+          "text": ""
+        }
+      ]
+    },
+    "com": [],
+    "btn": {
+      "max": 32,
+      "pull": true,
+      "ins": [
+        {
+          "type": 2,
+          "pin": [0],
+          "macros": [0, 0, 0]
+        }
+      ],
+      "tt": 32,
+      "mqtt": false
+    },
+    "ir": {
+      "pin": -1,
+      "type": 0,
+      "sel": true
+    },
+    "relay": {
+      "pin": -1,
+      "rev": false,
+      "odrain": false
+    },
+    "baud": 1152,
+    "if": {
+      "i2c-pin": [-1, -1],
+      "spi-pin": [-1, -1, -1]
+    }
+  },
+  "light": {
+    "scale-bri": 100,
+    "pal-mode": 0,
+    "aseg": false,
+    "gc": {
+      "bri": 1,
+      "col": 2.8,
+      "val": 2.8
+    },
+    "tr": {
+      "dur": 7,
+      "rpc": 5,
+      "hrp": true
+    },
+    "nl": {
+      "mode": 1,
+      "dur": 60,
+      "tbri": 0,
+      "macro": 0
+    }
+  },
+  "def": {
+    "ps": 1,
+    "on": true,
+    "bri": 128
+  }
+}
