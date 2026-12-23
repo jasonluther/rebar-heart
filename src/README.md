@@ -1,5 +1,7 @@
 # Installation Notes
 
+These notes are for running the heart from a Raspberry Pi. To run it from an ESP32 controller with WLED instead, see [WLED Configuration](wled/README.md).
+
 The Raspberry Pi setup process is always improving and changing, so you may find it takes different steps to get this software working.
 
 Here are installation instructions from December, 2023.
